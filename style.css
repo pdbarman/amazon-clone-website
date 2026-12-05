@@ -149,3 +149,30 @@
     font-weight: 700;
 }
 
+/* panel */
+
+.panel{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 40px;
+    background-color: #232f3e;
+    color: white;
+}
+
+.panel-op{
+    width:80%
+}
+
+.panel-op a{
+    color: white;
+    text-decoration: none;
+    display: inline;
+    margin-left: 20px;
+    font-size: 0.9rem;
+}
+
+.electronics{
+    font-size: 1rem;
+    font-weight: 700;
+}
