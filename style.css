@@ -1,0 +1,151 @@
+*{
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+}
+/* biggest parent block */
+.navbar{
+    height: 60px;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.border{
+    border: 1px solid transparent;
+}
+
+.border:hover{
+    border: 1px solid white;
+}
+
+/* logo */
+
+.nav-logo{
+    height: 50px;
+    width: 150px;
+}
+
+.logo{
+    background-image: url("images.jfif");
+    background-size: cover;
+    height: 50px;
+    width: 100%;
+}
+
+/* delivery location */
+
+.add-icon{
+    display: flex;
+    align-items: center;
+}
+
+.add-line1{
+    font-size: 0.85rem;
+    color: #cccccc;
+    margin-left: 23px;
+}
+
+.add-line2{
+    font-size: 1rem;
+    color: white;
+    margin-left: 3px;
+
+}
+
+/* search bar */
+
+.nav-search{
+    display: flex;
+    width: 626px;
+    height: 40px;
+    background-color: black;
+}
+
+.nav-search:hover{
+    border: 2px solid #f7a52b;
+}
+
+.nav-search:active{
+    border: 2px solid #f7a52b;
+}
+
+.search-select{
+    height: 40px;
+    width: 50px;
+    text-align: center;
+    border: none;
+    border-radius: 5px 0px 0px 5px;
+    background-color: #9c9b99;
+}
+
+.search-select:hover{
+    background-color: #7c7c7b;
+}
+
+.search-input{
+    width: 100%;
+    height: 38px;
+    font-size: 1rem;
+    border: none;
+}
+
+.search-button{
+    height: 40px;
+    width: 40px;
+    font-size: 1.2rem;
+    background-color: #f8c861;
+    border: none;
+    border-radius: 0px 5px 5px 0px;
+}
+
+.search-button:hover{
+    background-color: #f7c02b;
+}
+
+/*language settings*/
+
+.language-box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.language-select{
+    height: 22px;
+    width: 40px;
+}
+
+/* (sign in and sign up)  and  (orders and returns) */
+
+.nav-account{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.nav-one{
+    font-size: 0.85rem;
+    color: #cccccc;
+}
+
+.nav-two{
+    font-size: 1rem;
+    color: white;
+    font-weight: 700;
+}
+
+/* Cart */
+
+.nav-cart i {
+    font-size:30px;
+}
+
+.nav-cart{
+    font-size:1rem;
+    font-weight: 700;
+}
+
