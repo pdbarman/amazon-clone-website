@@ -29,7 +29,7 @@
 }
 
 .logo{
-    background-image: url("images.jfif");
+    background-image: url("/images/images.jfif");
     background-size: cover;
     height: 50px;
     width: 100%;
@@ -176,3 +176,32 @@
     font-size: 1rem;
     font-weight: 700;
 }
+
+/* hero section */
+
+.hero-section{
+    background-image: url("/images/hero-section.jpg");
+    background-size: cover;
+    height: 500px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    ;
+}
+
+.hero-msg{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 90%;
+    height: 40px;
+    margin-bottom:36px;
+    font-size: 0.9rem;
+}
+
+.hero-msg a{
+    color:#007185;
+    text-decoration: none;
+}
+
