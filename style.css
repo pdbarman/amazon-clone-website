@@ -36,7 +36,7 @@ a{
 }
 
 .logo{
-    background-image: url("/images/images.jfif");
+    background-image: url("images/images.jfif");
     background-size: cover;
     height: 50px;
     width: 100%;
@@ -188,7 +188,7 @@ a{
 /* hero section */
 
 .hero-section{
-    background-image: url("/images/hero-section.jpg");
+    background-image: url("images/hero-section.jpg");
     background-size: cover;
     height: 500px;
     display: flex;
